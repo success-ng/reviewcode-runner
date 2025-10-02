@@ -76,6 +76,8 @@ runs-on: ubuntu-latest
 ### Cấu hình PR Agent
 
 File workflow hiện tại đã được cấu hình để sử dụng **VNPay GenAI Gateway**:
+Hướng dẫn cấu hình khác:
+https://docs.google.com/document/d/16I5evHMx-t3r_pwSfYj7EtabL-ia4UoeTw7k8PrjTcY/edit?tab=t.w9juwekrkt84
 
 ```yaml
 env:
